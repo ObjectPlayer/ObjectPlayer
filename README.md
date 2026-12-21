@@ -1,7 +1,7 @@
-<h1 align="center">Sham Gir | Blockchain & Full Stack Developer</h1>
+<h1 align="center">Sham Gir | Principal Engineer & Blockchain Architect</h1>
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-7%20Years-brightgreen" alt="Experience"/>
-  <img src="https://img.shields.io/badge/Role-Blockchain%20Lead-blue" alt="Role"/>
+  <img src="https://img.shields.io/badge/Experience-8%2B%20Years-brightgreen" alt="Experience"/>
+  <img src="https://img.shields.io/badge/Role-Principal%20Engineer-blue" alt="Role"/>
 </p>
 
 <p align="center">
@@ -18,11 +18,13 @@
 
 <img align="right" width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ObjectPlayer&layout=compact&theme=radical" />
 
-I'm a **Blockchain Lead & Full Stack Developer** with 7+ years of experience architecting and implementing cutting-edge blockchain solutions across multiple ecosystems. My journey in blockchain began in 2018, and since then, I've:
+I'm a **Principal Engineer, Blockchain Architect & Web3 FinTech Specialist** with 8+ years of experience designing and delivering secure, scalable blockchain and financial applications across multiple ecosystems. My journey in blockchain began in 2018, and since then, I've:
 
 - **Pioneered** cross-chain applications connecting EVM networks with Flow and WAX ecosystems
 - **Architected** high-performance NFT marketplaces handling millions in transaction volume
 - **Developed** innovative DeFi protocols with advanced staking and DAO governance mechanisms
+- **Designed** vault-based financial infrastructure with off-chain NAV verification, role-based management, and configurable investment strategies
+- **Delivered** tokenized investment products, including ETF-style protocols and quote-based deposit and withdrawal workflows
 - **Implemented** secure smart contracts following industry best practices and security standards
 - **Led** technical teams across multiple blockchain projects from concept to production
 - **Mentored** junior developers in blockchain fundamentals and advanced smart contract development
@@ -94,43 +96,69 @@ Beyond coding, I'm an active contributor to the blockchain community through tec
   <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="k6"/>
 </p>
 
+- **Languages:** Solidity, Cadence, JavaScript, TypeScript, C++, C#, Java
+- **DeFi & Digital Assets:** Vault infrastructure, off-chain NAV integration, tokenization, ERC-20, ERC-721, ERC-1155, ERC-7621, DAO governance, staking, NFT marketplaces
+- **Web & Backend:** React, Next.js, Node.js, .NET, REST APIs, Web3.js, Ethers.js, Flow Client Library (FCL)
+- **Additional Blockchain Tools:** Remix, Covalent, EOS Studio
+- **Security & Testing:** Smart contract auditing, web application security, API security testing, penetration testing, code review, vulnerability assessment, threat modeling
+
 ## 💼 Professional Experience
 
-### Independent Blockchain Consultant & Security Auditor | (2025-Present)
-- Providing specialized blockchain consultancy services for startups and established companies
-- Conducting security audits and vulnerability assessments for smart contracts and DApps
-- Developing custom blockchain solutions as a freelance developer
-- Bug hunting and participating in security bounty programs
-- Offering technical advisory services for blockchain implementation and architecture
-- Specializing in cross-chain solutions and advanced proxy pattern implementations
+### Independent Blockchain Consultant & Freelancer | (Aug 2026-Present)
+- Providing end-to-end blockchain consulting, smart contract development, security auditing, tokenomics design, and Web3 integrations
+- Developed NFT marketplaces with royalty enforcement and metadata standards compliance
+- Engineered liquidity pools, yield optimization protocols, and cross-chain bridges
+- Optimized smart contract gas consumption and transaction throughput, reducing operational costs by up to 30%
+- Conducted application security assessments, smart contract audits, and code reviews across Web3 and AI-powered platforms
 
-### TagMango | Security Auditor (2024-Present)
-- Perform BlackBox testing on backend APIs
-- Identify vulnerabilities in blockchain-based applications
-- Ensure security of production systems
+### Vaultera | Principal Engineer (Jan 2026-Nov 2026)
+- Led end-to-end architecture and development of a vault-based financial platform
+- Implemented secure on-chain submission and verification of off-chain Net Asset Value (NAV) calculations
+- Designed role-based vault management and configurable investment strategies
+- Built quote-based deposit and withdrawal workflows so users could review and accept prices before executing transactions
 
-### Troon Technologies | Blockchain Lead (2018-2025)
-- Led blockchain development teams across multiple chains (Flow, EVM, WAX, EOS)
-- Developed smart contracts for NFT marketplaces, DeFi tools, and cross-chain applications
-- Implemented ERC-7621, ERC-20, and ERC-721 standards
-- Built staking mechanisms, DAO structures, and advanced proxy patterns (Transparent, Beacon, UUPS)
-- Integrated wallet solutions (Rainbow, WalletConnect, MetaMask)
-- Developed cross-chain communication using Axelar and Squid Router
-- Utilized Chainlink oracles for secure and reliable off-chain data integration
+### TagMango | Security Auditor (Jun 2024-Present)
+- Conduct security assessments of web and mobile applications and provide remediation strategies
+- Perform penetration testing across backend APIs and frontend systems
+- Develop and maintain threat models, risk assessments, and security requirements documentation
 
-### Kryptos | Sr. Blockchain & Backend Developer (2021)
-- Built multi-chain data aggregation systems for tax reporting
-- Developed profit/loss calculation for Web3 activities
-- Collaborated on blockchain wallet modules for regulatory compliance
+### Troon Technologies | Blockchain Lead (Nov 2018-Aug 2025)
+- Led 3+ cross-functional blockchain teams delivering multi-chain dApps across EVM, Flow, and WAX networks, supporting 100K+ users
+- Architected and launched Alvara, an ETF-style protocol, and RandomDEX with on-chain minting, rebalancing, and trading functionality
+- Implemented ERC-7621, ERC-20, and ERC-721 standards; launched the ALVA token on Avalanche C-Chain
+- Delivered 10+ smart contract modules covering DAO governance, staking, proxy upgrades, token emissions, and vesting
+- Integrated 45+ wallet options across 17 chains, including Rainbow, WalletConnect, and MetaMask
+- Enabled cross-chain interoperability using Chainlink, Axelar, and Squid Router across 5+ blockchain ecosystems
+- Led development of 9+ Flow and EOSIO dApps, including NowWhere, TriQuta, Madbop, XgStudio, InFlow Music, Driverz NFT, SlamNet, IMSA, and Bloomly, collectively reaching 150K+ users
+- Authored 20+ Cadence smart contracts for NFT minting, gameplay mechanics, and music ownership rights
+- Implemented Magic Link onboarding, custodial wallet flows, and cross-app identity support, increasing user conversion by 30%
+- Led NFT development for LGND on WAX, supporting 50K+ NFT mints and 30K+ marketplace transactions
+- Built SimpleAssets and AtomicAssets contracts, marketplaces, auctions, multi-signature wallets, and pack-opening mechanisms
+- Developed 20+ EOS smart contracts and decentralized identity systems using Hyperledger Indy
+- Contributed to Liquidus and the Bahamas Corporate Registry with digital onboarding, KYC/AML workflows, and document attestation
 
-### Zeptagram NFT | Blockchain Lead & Consultant (2021)
-- Developed distributed NFT (dNFT) solutions for music artists
-- Built NFT marketplace with royalty distribution mechanisms
+### Kryptoskatt | Sr. Blockchain Developer (Jan 2021-Dec 2021)
+- Built historical and real-time data aggregation for 100K+ wallet addresses across 10+ EVM and non-EVM blockchains
+- Developed pipelines covering 50+ DeFi, NFT, and trading platforms for profit/loss calculations and jurisdiction-compliant tax reporting
+- Engineered tracking for LP staking, token swaps, yield farming, and NFT trades, achieving over 85% data accuracy
+
+### Zeptagram | Blockchain Lead & Consultant (Jul 2021-Dec 2021)
+- Led architecture for a decentralized music NFT marketplace serving 300+ artists
+- Developed tokenization, sales, and multi-party royalty distribution contracts
+- Advised on Web3 strategy for scalable music rights infrastructure
+
+### Troon Technologies | Blockchain Intern (Jul 2018-Oct 2018)
+- Built foundational knowledge of consensus, distributed networks, blockchain layers, gas mechanics, governance, and wallet architecture
 
 ## 🏆 Hackathon Achievements
 
 - **SNI Hackathon 2021**: 2nd place with Team CEVEN, built EOS-based environmental tracking platform
 - **Moralis Hackathon 2022**: Developed multi-chain portfolio manager for profit/loss tracking
+
+## Education
+
+- **BS in Computer Science**, Bahria University, Islamabad (Sep 2014-May 2018)
+- **Silver Medal**, second rank with a CGPA of **3.74/4.00**
 
 ## 📫 Contact Me
 
@@ -140,4 +168,4 @@ Feel free to reach out via [Email](mailto:sham@objectplayer.com) or [Telegram](h
   <img src="https://github-readme-stats.vercel.app/api?username=ObjectPlayer&show_icons=true&theme=radical" alt="GitHub Stats"/>
 </p>
 
-<p align="right"><sub>Last updated: October 2025</sub></p>
+<p align="right"><sub>Last updated: December 2026</sub></p>
